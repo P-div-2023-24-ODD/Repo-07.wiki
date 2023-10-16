@@ -1,4 +1,4 @@
-|name|address|email|interests|special skills|github|
+|0|1|2|3|4|5|
 |------|----|-------|-----|---------|--------------|
 |NAME:   |HEMANT DARUR | BASHIRAHAMAD F G| MAITRI P| SARA P |ATHARVA S|                     
 |ADDRESS:|KLE TECH UNIVERSITY        |KLE TECH UNIVERSITY         |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY                 |KLE TECH UNIVERSITY |                 
